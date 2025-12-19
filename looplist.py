@@ -1,7 +1,7 @@
 # learning to push codes to GITHUB.
-list=["G","I","T","H","U","B"]
-
-for i in list:
-    if list==[]:
+list1 = ["G","I","T"]
+list2 = ["H","U","B"]
+for i,j in zip(list1,list2):
+    if list1 == [] and list2 == [] :
         break
-    print(i)
+    print(i    ,    j)
